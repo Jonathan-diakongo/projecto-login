@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+   
+    body {
+        background-image: linear-gradient(to bottom, var(--cor2), var(--cor1));
+    }
+
+    section#login {
+        width: 80vw;
+        height: 285px;
+    }
+
+    section#login > div#imagem {
+        float: left;
+        width: 30%;
+        height: 100%;
+        background-size: cover;
+        background-position:center bottom;
+    }
+    
+    section#login > div#formulario {
+        float: right;
+        width: 70%;
+    }
+
+    div#formulario > p {
+        margin-bottom: 10px;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    
+    body {
+        background-image: linear-gradient(to bottom, var(--cor2), var(--cor1));
+    }
+    
+    section#login {
+        width: 992px;
+        height: 320px;
+    }
+
+    section#login > div#imagem {
+        float: right;
+        width: 50%;
+        height: 100%;
+        background-size: cover;
+        background-position: left top;
+        
+    }
+
+    section#login > div#formulario {
+        float: left;
+        width: 50%;
+    }
+
+    div#formulario > p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+    
+}
